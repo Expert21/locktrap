@@ -1,0 +1,11 @@
+# LockTrap runtime artifacts — never commit
+state.json
+trap.log
+
+# Test copies
+*-TEST.ps1
+*-TEST.vbs
+
+# Local env / secrets (belt-and-suspenders; topic should be in an env var, not a file)
+*.env
+secrets.*
